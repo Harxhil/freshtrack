@@ -1,0 +1,87 @@
+.calendar-container {
+    padding: 25px;
+}
+
+.calendar-container h2 {
+    margin-bottom: 20px;
+}
+
+.calendar-grid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 10px;
+}
+
+/* Header */
+.day-header {
+    text-align: center;
+    font-weight: bold;
+    padding: 10px;
+    background: #fff;
+    border-radius: 8px;
+}
+
+/* Cells */
+.calendar-cell {
+    min-height: 100px;
+    background: #fff;
+    border-radius: 12px;
+    padding: 8px;
+    position: relative;
+}
+
+.calendar-cell.empty {
+    background: transparent;
+}
+
+/* Date number */
+.date-number {
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+/* Food names */
+.food-name {
+    font-size: 12px;
+    margin-top: 3px;
+    padding: 3px 6px;
+    border-radius: 6px;
+    background: rgba(0,0,0,0.05);
+}
+
+/* Status colors */
+.calendar-cell.expired {
+    background: #FBE4E4;
+}
+
+.calendar-cell.soon {
+    background: #FFF1D6;
+}
+
+.calendar-cell.safe {
+    background: #E6F6EC;
+}
+
+/* =========================
+   DARK MODE – FORCE ALL CALENDAR TEXT DARK
+========================= */
+
+/* Day headers (SUNDAY, MONDAY, etc.) */
+body.dark-mode .day-header {
+    color: #111 !important;
+}
+
+/* Calendar cells and ALL text inside */
+body.dark-mode .calendar-cell,
+body.dark-mode .calendar-cell * {
+    color: #111 !important;
+}
+
+/* Optional: empty cells */
+body.dark-mode .calendar-cell.empty {
+    background: #1e1e1e;
+    color: #777 !important;
+}
+
+

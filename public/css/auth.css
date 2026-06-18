@@ -1,0 +1,143 @@
+:root {
+    --bg: #EBF4DD;
+    --soft: #90AB8B;
+    --main: #5A7863;
+    --dark: #3B4953;
+}
+
+* {
+    box-sizing: border-box;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: var(--bg);
+}
+
+/* ============================
+   BACKGROUND WITH FOOD DOODLES
+============================ */
+.auth-bg {
+    min-height: 100vh;
+    background-color: var(--bg);
+    background-image: url("/images/food-bg.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+/* ============================
+   CENTER CARD
+============================ */
+.auth-wrapper {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Card */
+.auth-card {
+    width: 380px;
+    background: #ffffff;
+    padding: 35px 30px;
+    border-radius: 20px;
+    box-shadow: 0 25px 60px rgba(0,0,0,0.15);
+}
+
+/* Headings */
+.auth-card h2 {
+    margin: 0;
+    text-align: center;
+    color: var(--dark);
+    font-size: 24px;
+}
+
+.auth-card p {
+    text-align: center;
+    color: #666;
+    font-size: 14px;
+    margin: 8px 0 25px;
+}
+
+/* Inputs */
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 12px 14px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    font-size: 14px;
+    transition: border 0.2s ease, box-shadow 0.2s ease;
+}
+
+.form-group input:focus {
+    outline: none;
+    border-color: var(--main);
+    box-shadow: 0 0 0 2px rgba(90, 120, 99, 0.15);
+}
+
+/* ============================
+   BUTTON (USED BY BOTH OTP & REGISTER)
+============================ */
+.auth-btn {
+    width: 100%;
+    padding: 13px;
+    border: none;
+    border-radius: 12px;
+    background: var(--main);
+    color: #fff;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 10px;
+
+    /* Animation */
+    transition: 
+        background 0.25s ease,
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+/* Hover animation */
+.auth-btn:hover {
+    background: var(--dark);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 18px rgba(0,0,0,0.15);
+}
+
+/* Click animation */
+.auth-btn:active {
+    transform: translateY(0);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.12);
+}
+
+/* Disabled state (future-proof) */
+.auth-btn:disabled {
+    background: #b5b5b5;
+    cursor: not-allowed;
+    transform: none;
+    box-shadow: none;
+}
+
+/* Footer */
+.auth-footer {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+.auth-footer a {
+    color: var(--main);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.auth-footer a:hover {
+    text-decoration: underline;
+}
